@@ -41,6 +41,8 @@ requirements:
     - opentelemetry-api ~=1.45.2
     - opentelemetry-sdk ~=1.45.2
     - psutil >=5.9,<8
+    # msal-extensions 0.3.0 has requirement portalocker~=1.0
+    - portalocker ~=1.0
     # - pywin32 >=306
 
 tests:
