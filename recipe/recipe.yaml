@@ -24,7 +24,7 @@ requirements:
     - pip
     - setuptools
   run:
-	- python >=${{ python_min }}  
+    - python >=${{ python_min }}  
     - typing_extensions
     - azure-storage-blob
     - django
