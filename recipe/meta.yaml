@@ -1,5 +1,5 @@
 {% set name = "azure-monitor-opentelemetry-exporter" %}
-{% set version = "1.0.0b60" %}
+{% set version = "1.0.0b61" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/azure_monitor_opentelemetry_exporter-{{ version }}.tar.gz
-  sha256: 68c9ba06e17551975b1ad592cf20f985043ccad5df408b54d43cf2e1c504878c
+  sha256: 4f089ff78b09c03b4441fba3b8dce5ff1e82eb4ac6d076dbac0ed1626abbb1fb
 
 build:
   noarch: python
@@ -37,6 +37,7 @@ requirements:
     - opentelemetry-api ~=1.45.2
     - opentelemetry-sdk ~=1.45.2
     - psutil <8,>=5.9
+    # - pywin32 >=306
 
 test:
   imports:
